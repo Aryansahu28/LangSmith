@@ -18,7 +18,7 @@ from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
 
-PDF_PATH = "rich-dad-poor-dad.pdf"  # change to your file
+# PDF_PATH = "rich-dad-poor-dad.pdf"  # change to your file
 INDEX_ROOT = Path(".indices")
 INDEX_ROOT.mkdir(exist_ok=True)
 
@@ -170,8 +170,8 @@ def setup_pipeline_and_query(
     )
 
 # ----------------- CLI -----------------
-if __name__ == "__main__":
-    print("PDF RAG ready. Ask a question (or Ctrl+C to exit).")
-    q = input("\nQ: ").strip()
-    ans = setup_pipeline_and_query(PDF_PATH, q)
-    print("\nA:", ans)
+# if __name__ == "__main__":
+#     print("PDF RAG ready. Ask a question (or Ctrl+C to exit).")
+#     q = input("\nQ: ").strip()
+#     ans = setup_pipeline_and_query(PDF_PATH, q)
+#     print("\nA:", ans)

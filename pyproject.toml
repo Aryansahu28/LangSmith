@@ -23,5 +23,8 @@ dependencies = [
     "faiss-cpu>=1.13.2",
     "sentence-transformers>=5.4.1",
     "pypdf>=6.10.2",
+    "fastapi>=0.136.0",
+    "uvicorn>=0.44.0",
+    "python-multipart>=0.0.26",
 ]
 
