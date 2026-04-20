@@ -57,4 +57,4 @@ async def process_file(
     except Exception as e:
         # If an error occurs during processing, ensure the file is still deleted
         cleanup_temporary_file(tmp_file_path)
-        return {"error": str(e)}
+        return {"error for not processing": str(e)}
